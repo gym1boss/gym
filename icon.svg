@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Зал">
+  <rect width="512" height="512" rx="104" fill="#0F3B26"/>
+  <g stroke="#D1FF38" stroke-width="34" stroke-linecap="round" fill="none">
+    <line x1="136" y1="256" x2="376" y2="256"/>
+    <line x1="168" y1="180" x2="168" y2="332"/>
+    <line x1="344" y1="180" x2="344" y2="332"/>
+    <line x1="222" y1="212" x2="222" y2="300"/>
+    <line x1="290" y1="212" x2="290" y2="300"/>
+  </g>
+</svg>
