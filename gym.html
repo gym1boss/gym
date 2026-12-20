@@ -341,7 +341,7 @@ const ad=(k,n)=>{const d=pk(k);d.setDate(d.getDate()+n);return dk(d)};
 const cap=t=>t.charAt(0).toUpperCase()+t.slice(1);
 const lbl=(k,o)=>pk(k).toLocaleDateString(LOC,o);
 const F=x=>String(Math.round(x*10)/10).replace(".",DEC);
-const SB_URL="https://fzsmjvpfbslkpjhrkwkd.supabase.co",SB_KEY="sb_publishable_SYkBuzhZ-f2uFpFwxVoHoA_bpQ4NQwN";
+const SB_URL="https://axwuzchzxeumqovanamb.supabase.co",SB_KEY="sb_publishable_gIDWCE9uipFvL4xtL1Topw_xzMCKRP-";
 let sb=null,REC=false;
 function initSB(){if(sb||!window.supabase)return;try{sb=supabase.createClient(SB_URL,SB_KEY);sb.auth.onAuthStateChange(ev=>{if(ev==="PASSWORD_RECOVERY"){REC=true;setTimeout(openNewPass,700)}})}catch(e){}}
 let S={},UID=null,EMAIL="",SYNC="",ST=null,tab="train",sel=dk(),PR="m",PX=null,PM="ex",PG="Все",XG="Все",CM={y:new Date().getFullYear(),m:new Date().getMonth()},WT=null,PEX="",CLIP=null,BWC=null,WUW=null,LPT=null,LPF=false,LPX=0,LPY=0,DR=null,DGF=false;
